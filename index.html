@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Bineesh Moozhippurath | Assistant Professor | AI &amp; Data Science</title>
+<meta name="description" content="Dr. Bineesh Moozhippurath, Assistant Professor in AI and Data Science at Jyothi Engineering College. Publications, funded projects, mentoring and training.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f6f7f9;--panel:#fff;--ink:#16213a;--mute:#5b6478;--line:#dfe3ea;--accent:#0f6b6b;--accent-soft:#e2f1f0;--side:#16213a;--side-ink:#d7dcea}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1420;--panel:#171e2e;--ink:#e8ebf3;--mute:#9aa3b8;--line:#28314a;--accent:#5cc7c0;--accent-soft:#18322f;--side:#0b0f19;--side-ink:#b7bfd3}}
+:root[data-theme=dark]{--bg:#0f1420;--panel:#171e2e;--ink:#e8ebf3;--mute:#9aa3b8;--line:#28314a;--accent:#5cc7c0;--accent-soft:#18322f;--side:#0b0f19;--side-ink:#b7bfd3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px)}
+a{color:var(--accent)}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.2;margin:0}
+aside{position:fixed;inset:0 auto 0 0;width:270px;background:var(--side);color:var(--side-ink);overflow-y:auto;padding:1.5rem 1rem;z-index:20;transition:transform .2s}
+aside .brand{font:600 1.15rem Literata,serif;color:#fff;margin:0 .6rem 1.2rem;display:block;text-decoration:none}
+aside h4{font:600 .8rem "Public Sans";margin:1.3rem .6rem .3rem;color:#8c96b0}
+aside a.nav{display:block;padding:.4rem .6rem;border-radius:6px;color:var(--side-ink);text-decoration:none;font-size:.94rem}
+aside a.nav:hover{background:rgba(255,255,255,.08)}
+aside a.nav.on{background:var(--accent);color:#fff}
+#theme{margin:1.5rem .6rem 0;background:none;border:1px solid #3a4562;color:var(--side-ink);padding:.4rem .8rem;border-radius:6px;cursor:pointer;font:inherit;font-size:.88rem}
+#menu{display:none;position:fixed;top:calc(.6rem + env(safe-area-inset-top,0px));left:.6rem;z-index:30;background:var(--side);color:#fff;border:0;border-radius:6px;font-size:1.3rem;width:2.5rem;height:2.5rem}
+main{margin-left:270px;padding:3rem clamp(1.2rem,5vw,4rem) 4rem;max-width:1000px}
+section{display:none}section.on{display:block}
+section>h2{font-size:1.9rem;margin-bottom:.4rem}
+.sub{color:var(--mute);margin:0 0 1.6rem}
+.hero h1{font-size:clamp(2rem,5vw,3rem)}
+.role{color:var(--mute);font-size:1.1rem;margin:.4rem 0 1rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2rem}
+.links a{border:1px solid var(--line);background:var(--panel);padding:.35rem .8rem;border-radius:999px;text-decoration:none;font-size:.88rem;font-weight:500}
+.links a:hover{border-color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none;margin:.6rem 0 2rem}
+.tags li{background:var(--accent-soft);color:var(--accent);padding:.25rem .75rem;border-radius:6px;font-size:.9rem}
+.hero h2,.block h2{font-size:1.35rem;margin:2rem 0 .6rem}
+.hero p{max-width:68ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.8rem}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1rem;text-decoration:none;color:var(--ink)}
+.stat b{display:block;font:600 2rem Literata,serif;color:var(--accent)}
+.stat span{font-size:.88rem;color:var(--mute)}
+.stat:hover{border-color:var(--accent)}
+.cards{display:grid;gap:.8rem}
+.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:1rem 1.2rem}
+.card h3{font-size:1.05rem;margin-bottom:.25rem}
+.card p{margin:0;color:var(--mute);font-size:.94rem}
+.card .yr{float:right;color:var(--mute);font-size:.88rem;margin-left:1rem}
+#q{width:100%;max-width:380px;padding:.55rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit;margin-bottom:1rem}
+.empty{color:var(--mute)}
+footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){aside{transform:translateX(-100%)}aside.open{transform:none}#menu{display:block}main{margin-left:0;padding-top:4rem}}
+</style>
+</head>
+<body>
+<button id="menu" aria-label="Open menu">☰</button>
+<aside id="side"></aside>
+<main id="main"></main>
+
+<script>
+/* ========== EDIT YOUR CONTENT HERE ========== */
+const SITE = {
+  name: "Dr. Bineesh Moozhippurath",
+  role: "Assistant Professor, Artificial Intelligence & Data Science | Jyothi Engineering College, Thrissur",
+  links: [
+    ["ORCID", "https://orcid.org/0009-0009-6425-9605"],
+    ["Scopus (57198890708)", "https://www.scopus.com/authid/detail.uri?authorId=57198890708"],
+    ["Scopus (59452552800)", "https://www.scopus.com/authid/detail.uri?authorId=59452552800"],
+    ["College profile", "https://jeccac.in/Department/CoursesController/staffProfile/54/1"]
+  ],
+  about: [
+    "Dr. Bineesh Moozhippurath is an Assistant Professor in the Department of Artificial Intelligence & Data Science at Jyothi Engineering College, Thrissur, with nearly 20 years of continuous teaching experience. He holds a PhD in Computer Science & Engineering from Christ (Deemed to be University), Bengaluru.",
+    "His research focuses on deep learning and graph neural networks for medical imaging and disease prediction, and on AI-based assistive technologies. He has 18 publications in IEEE conferences and Scopus-indexed journals, leads a KTU-funded project on sign language recognition, and has guided many B.Tech projects in applied AI."
+  ],
+  interests: ["Deep Learning", "Graph Neural Networks", "Medical Image Analysis", "Metabolomics Pathway Prediction", "Sign Language Recognition", "Assistive Technologies", "Deepfake Detection", "IoT and AI", "Educational Data Mining", "Data Science"],
+  highlights: [
+    ["Research publications", "4 journal articles and 14 IEEE conference papers, indexed in Scopus and IEEE Xplore."],
+    ["Funded research", "Sign Language Recognition & Translation, funded by APJ Abdul Kalam Technological University (Dec 2024 to Jun 2025)."],
+    ["Student mentoring", "Guided B.Tech main and mini projects in AI, several of which led to IEEE conference publications. Mentored the team that won 2nd runner-up at Reboot Kerala Hackathon 2020."]
+  ]
+};
+
+const GROUPS = [
+  ["Publications", [
+    ["journal", "Journal Articles", [
+      ["Deep learning ensembles for lung cancer detection in thoracic CT scans leveraging generative adversarial network technology", "IAES International Journal of Artificial Intelligence, 15(2), 1605–1612. With J. Natarajan. DOI: 10.11591/ijai.v15.i2.pp1605-1612", "2026"],
+      ["Metabolomics pathway prediction using enhanced graph convolutional networks with graph attention networks", "International Journal of Online and Biomedical Engineering, 21(10). With J. Natarajan. DOI: 10.3991/ijoe.v21i10.55539", "2025"],
+      ["Lung cancer prediction with advanced graph neural networks", "Indonesian Journal of Electrical Engineering and Computer Science, 37(2), 1077–1084. With J. Natarajan. DOI: 10.11591/ijeecs.v37.i2.pp1077-1084", "2025"],
+      ["Review of fall detection and alert systems for elderly people", "International Journal of Engineering Research & Technology (IJERT), Vol. 10", ""]]],
+    ["conf-ieee", "Conference Papers (IEEE Xplore)", [
+      ["A multimodal AI framework for interactive disease prediction and personalized healthcare guidance", "ICIET 2026. DOI: 10.1109/iciet70550.2026.11712683", "2026"],
+      ["A privacy-preserving cross-platform photo intelligence and travel assistance system using federated learning", "ICIET 2026. DOI: 10.1109/iciet70550.2026.11712715", "2026"],
+      ["Efficient and reliable scoliosis classification from X-ray images using deep learning", "ICIET 2026. DOI: 10.1109/iciet70550.2026.11712575", "2026"],
+      ["Enhancing digital media authenticity with a real-time ResNeXt–LSTM deepfake detection framework", "ICIET 2026. DOI: 10.1109/iciet70550.2026.11712913", "2026"],
+      ["FemurRecon AI: A deep learning framework for femur segmentation, fracture reconstruction, and implant planning from 3D CT images", "ICIET 2026. DOI: 10.1109/iciet70550.2026.11712884", "2026"],
+      ["An AI-based hands-free communication system using eye blinks and Morse code with YOLOv8 and LSTM prediction", "ADSSSC 2026, Thrissur. Kannan, Vinoj, Pathirikattil, Prasad and Moozhippurath. DOI: 10.1109/ADSSSC67751.2026.11582006", "2026"],
+      ["A deep learning framework for virtual drawing and geometric shape prediction using convolutional neural networks", "NetACT 2025. DOI: 10.1109/netact65906.2025.11187837", "2025"],
+      ["IoT based real time crop recommendation system using random forest classifier", "NetACT 2025. DOI: 10.1109/netact65906.2025.11188137", "2025"],
+      ["AI-powered student dropout prediction using AutoGluon FT-Transformer", "ACCTHPA 2025. DOI: 10.1109/accthpa65749.2025.11168572", "2025"],
+      ["Blind assist system for currency recognition using sequential convolutional neural networks", "ICTEST 2025. DOI: 10.1109/ictest64710.2025.11042604", "2025"],
+      ["Enhancing real-time communication with a smart glove: LSTM based sign language recognition", "ACCESS 2025, pp. 708–714. DOI: 10.1109/access65134.2025.11135890", "2025"],
+      ["Enhancing metabolomics pathway prediction with sequential graph convolutional network", "IEEE CSNT 2025, pp. 733–737. With J. Natarajan. DOI: 10.1109/csnt64827.2025.10967932", "2025"],
+      ["Enhanced lung cancer detection using graph convolutional networks (GCN) approach", "IEEE ICTBIG 2024, pp. 1–6. With J. Natarajan. DOI: 10.1109/ictbig64922.2024.10911204", "2024"],
+      ["A novel method for brain proficiency analysis based on audio tracking", "IEEE ICCPCT 2017, Kollam, pp. 1–5. DOI: 10.1109/ICCPCT.2017.8074319", "2017"]]]]],
+  ["Research and mentoring", [
+    ["funded", "Funded Projects", [
+      ["Sign Language Recognition & Translation", "APJ Abdul Kalam Technological University (KTU)", "Dec 2024 – Jun 2025"]]],
+    ["projects", "B.Tech Projects Guided", [
+      ["An AI-Based Hands-Free Communication System Using Eye Blinks and Morse Code", "Main project", "2026"],
+      ["Sign Language Recognition and Translation", "Main project", "2025"],
+      ["Real Time Crop Recommendation System", "Mini project", "2025"],
+      ["A Framework for Virtual Drawing and Geometric Shape Prediction", "Mini project", "2025"],
+      ["Navigation Assistant System for Visually Impaired", "Main project", "2024"],
+      ["Blind Assist for Currency Recognition", "Mini project", "2024"],
+      ["Real-Time DeepFake Detection for Online Media Integrity", "Main project", "2024"],
+      ["Scoliosis Diagnosis Using Deep Learning", "Mini project", "2023"]]]]],
+  ["Achievements", [
+    ["talk", "Talks & Achievements", [
+      ["Invited talk: Big Data & Analytics", "For B.Voc Data Science & Analytics students, MES Ponnani College", "2024"],
+      ["Mentor, team \"Early Hustlers\": 2nd runner-up", "Reboot Kerala Hackathon (Local Self Government Department theme), online, 21–23 Aug", "2020"]]],
+    ["fdp", "FDPs & Training Attended", [
+      ["National Capacity Building Programme on Research and Publications", "IIT Dharwad, 8–19 Dec", "2025"],
+      ["FDP on Modern Computing & Intelligent Systems", "Mahaguru Institute of Technology, 25–29 Nov", "2025"],
+      ["FDP on Next-Gen AI Training: Models, Methods and Machines", "Rajiv Gandhi Institute of Technology, 18–23 Aug", "2025"],
+      ["FDP on Exploring AI Applications through MATLAB", "Jyothi Engineering College with CoreEL Technologies and MathWorks, 19–23 May", "2025"],
+      ["ATAL FDP on Advanced Techniques in AI and Machine Learning", "College of Engineering Cherthala, 6–11 Jan", "2025"],
+      ["International FDP on Data Visualization and Analytics (Excel, Power BI, Tableau, Generative AI)", "Marian College Kuttikkanam, 7–11 Jul", "2024"],
+      ["STTP on Data Analytics & AI", "CCSIT, University of Calicut", "2024"],
+      ["National FDP on Outcome-based Education & Essential Tools for AI Teachers", "Carmel College, Thrissur", "2023"],
+      ["Machine Learning: A Trajectory through the World of Adaptive Algorithms", "ICT Academy, 22–26 Aug", "2022"],
+      ["Data Analytics and Machine Learning Workshop", "Amal Jyothi Engineering College, 3–8 Aug", "2021"],
+      ["Java Programming Workshop", "Oracle Academy, 4–8 May", "2020"],
+      ["ARM-Based Embedded System Development Workshop", "NIT Calicut, 17–23 Jun", "2018"],
+      ["Advanced Operating Systems", "NIT Calicut, 29 Jun – 4 Jul", "2014"],
+      ["Faculty Updation Training on Network Programming & Security Engineering", "C-DAC Hyderabad, 11–22 Jun", "2012"]]]]],
+  ["Background", [
+    ["qualification", "Qualification", [
+      ["PhD, Computer Science & Engineering", "Christ (Deemed to be University), Bengaluru. Supervisor: Dr. Jayapandian Natarajan", "2020 – 2026"],
+      ["M.E., Computer & Communication Engineering", "Anna University, Chennai", "2011"],
+      ["B.Tech, Information Technology", "Cochin University of Science & Technology, Kochi", "2006"]]],
+    ["experience", "Experience", [
+      ["Assistant Professor", "Jyothi Engineering College, Thrissur. Department of Artificial Intelligence & Data Science since Oct 2022", "2012 – present"],
+      ["Lecturer", "Jyothi Engineering College, Thrissur", "2006 – 2011"]]]]]
+];
+/* ========== END OF CONTENT ========== */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const all = GROUPS.flatMap(g => g[1]);
+const count = id => (all.find(p => p[0] === id) || [0,0,[]])[2].length;
+
+// Sidebar
+$("#side").innerHTML =
+  `<a class="brand" href="#home">${esc(SITE.name)}</a><a class="nav" href="#home">Home</a><a class="nav" href="#impact">Research Impact</a>` +
+  GROUPS.map(g => `<h4>${esc(g[0])}</h4>` + g[1].map(p => `<a class="nav" href="#${p[0]}">${esc(p[1])}</a>`).join("")).join("") +
+  `<button id="theme">Light / Dark</button>`;
+
+// Sections
+const home = `<section id="home" class="hero">
+  <h1>${esc(SITE.name)}</h1><p class="role">${esc(SITE.role)}</p>
+  <div class="links">${SITE.links.map(l => `<a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join("")}</div>
+  <h2>About</h2>${SITE.about.map(t => `<p>${esc(t)}</p>`).join("")}
+  <h2>Research interests</h2><ul class="tags">${SITE.interests.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+  <h2>Key achievements</h2><div class="cards">${SITE.highlights.map(h => `<div class="card"><h3>${esc(h[0])}</h3><p>${esc(h[1])}</p></div>`).join("")}</div>
+  <h2>My work in numbers</h2>
+  <div class="stats">${["journal","conf-ieee","funded","projects","talk","fdp"].map(id => {
+    const p = all.find(x => x[0] === id); return `<a class="stat" href="#${id}"><b data-n="${p[2].length}">0</b><span>${esc(p[1])}</span></a>`}).join("")}</div>
+</section>`;
+
+const impact = `<section id="impact"><h2>Research Impact</h2><p class="sub">Totals counted from the lists in this portal.</p>
+  <div class="stats">${all.map(p => `<a class="stat" href="#${p[0]}"><b>${p[2].length}</b><span>${esc(p[1])}</span></a>`).join("")}</div></section>`;
+
+const lists = all.map(p => `<section id="${p[0]}" class="block"><h2>${esc(p[1])}</h2><p class="sub">${p[2].length} item${p[2].length === 1 ? "" : "s"}</p>
+  <input id="q-${p[0]}" data-list="${p[0]}" type="search" placeholder="Search in this list" id="q" aria-label="Search ${esc(p[1])}">
+  <div class="cards" id="l-${p[0]}"></div></section>`).join("");
+
+$("#main").innerHTML = home + impact + lists + `<footer>© ${new Date().getFullYear()} ${esc(SITE.name)}</footer>`;
+
+function renderList(id, term = "") {
+  const p = all.find(x => x[0] === id), t = term.toLowerCase();
+  const rows = p[2].filter(r => r.join(" ").toLowerCase().includes(t));
+  $("#l-" + id).innerHTML = rows.length
+    ? rows.map(r => `<div class="card"><span class="yr">${esc(r[2] || "")}</span><h3>${esc(r[0])}</h3><p>${esc(r[1] || "")}</p></div>`).join("")
+    : `<p class="empty">${p[2].length ? "No matches." : "Nothing added yet. Add items in the GROUPS list at the top of the script."}</p>`;
+}
+all.forEach(p => renderList(p[0]));
+document.querySelectorAll("input[data-list]").forEach(i => i.addEventListener("input", () => renderList(i.dataset.list, i.value)));
+
+// Routing by hash
+const ids = ["home","impact",...all.map(p => p[0])];
+function route() {
+  const id = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === id));
+  document.querySelectorAll("a.nav").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
+  $("#side").classList.remove("open"); window.scrollTo(0, 0);
+  if (id === "home") countUp();
+}
+function countUp() {
+  const reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  document.querySelectorAll("[data-n]").forEach(el => {
+    const n = +el.dataset.n; if (reduce || !n) { el.textContent = n; return; }
+    let i = 0; const step = Math.max(1, Math.ceil(n / 20));
+    const t = setInterval(() => { i = Math.min(n, i + step); el.textContent = i; if (i === n) clearInterval(t); }, 40);
+  });
+}
+addEventListener("hashchange", route); route();
+
+// Menu and theme
+$("#menu").onclick = () => $("#side").classList.toggle("open");
+$("#theme").onclick = () => {
+  const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
+  r.dataset.theme = dark ? "light" : "dark";
+};
+</script>
+</body>
+</html>
